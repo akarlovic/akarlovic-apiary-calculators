@@ -158,3 +158,4 @@ Adds one-click shortcode copying. Existing settings and shortcodes are unchanged
 
 = 2.2.1 =
 Adds standard plugin documentation. Existing calculator shortcodes and settings are unchanged.
+
